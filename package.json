@@ -1,0 +1,17 @@
+{
+  "name": "micro-web",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "api-server": "yarn workspace api-server start:dev",
+    "shop-server": "yarn workspace shop-server start:dev",
+    "build": "yarn workspaces run build",
+    "start:all": "concurrently \"yarn api-server\" \"yarn shop-server\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
