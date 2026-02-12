@@ -13,6 +13,8 @@ export class AppController {
 
   @MessagePattern({ cmd: 'get_products' })
   getProducts(): any[] {
+    console.log('run in shoppp');
+    
     return this.appService.getProducts();
   }
 }

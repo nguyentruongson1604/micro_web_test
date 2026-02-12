@@ -11,7 +11,7 @@ import { ProductModule } from './modules/product/product.module';
         name: 'SHOP_SERVICE',
         transport: Transport.TCP,
         options: {
-          host: 'localhost',
+          host: 'shop-server',
           port: 3001,
         },
       },

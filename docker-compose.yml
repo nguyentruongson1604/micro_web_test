@@ -1,0 +1,25 @@
+version: '3.8'
+services:
+  api-server:
+    build:
+      context: .
+      dockerfile: ./apps/api-server/Dockerfile
+    container_name: api-server-test
+    ports:
+      - "3000:3000"
+    working_dir: /app/apps/api-server
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+
+  shop-server:
+    build:
+      context: .
+      dockerfile: ./apps/shop-server/Dockerfile
+    container_name: shop-server-test
+    ports:
+      - "3001:3001"
+    working_dir: /app/apps/shop-server
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped

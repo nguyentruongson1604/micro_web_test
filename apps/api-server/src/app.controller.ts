@@ -17,6 +17,8 @@ export class AppController {
 
   @Get('products')
   getProducts(): Observable<any> {
+    console.log('run hereee');
+    
     return this.shopClient.send({ cmd: 'get_products' }, {});
   }
 
